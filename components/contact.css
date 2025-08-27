@@ -1,0 +1,125 @@
+.contact{
+    text-align: center;
+  font-size: var(--size-xl);
+    padding-top: 2em;
+    color: var(--clr-slate800);
+}
+
+.contact__header{
+  font-size: var(--size-4xl);
+  font-family: 'Bevellier', sans-serif;
+  font-family: 'Cabinet Grotesk', sans-serif;
+  font-family: 'Panchang', sans-serif;
+  padding-right: 1em;
+}
+.btn {
+    background-color: var(--clr-slate800);
+    color: rgb(233, 216, 216);
+    padding: .5em 1em;
+    border: 10px;
+    margin-bottom: 2em;
+    margin-top: 2em;
+    margin-right: 3em;
+    outline: none;
+    position: relative;
+    cursor: pointer;
+  font-size: 20px;
+  border-radius: 8px;
+    --background-color: #c7b5b5;
+    --border-size: 5px;
+    --accent-color: rgb(212, 224, 230);
+  }
+
+.btn.btn-background-circle::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    background-color: var(--clr-slate800);
+    border-radius: 50%;
+    transition: transform 500ms ease-in-out;
+  
+    transform: scale(1.5);
+  }
+  
+  .btn.btn-background-circle:hover::before,
+  .btn.btn-background-circle:focus::before {
+    transform: scale(0);
+  }
+  
+  .btn.btn-background-circle {
+    z-index: 1;
+    overflow: hidden;
+    background-color: var(--clr-stn300);
+    transition: color 500ms ease-in-out;
+  }
+  
+  .btn.btn-background-circle:hover,
+  .btn.btn-background-circle:focus {
+    color: white;
+  }
+
+
+  @media (max-width: 1280px){
+    .btn {
+     
+      margin-left: 1em;
+    } 
+  }
+    
+  
+  @media (max-width: 1024px) {
+    .btn {
+     
+      margin-left: 1.7em;
+    
+    
+  }
+  .contact__header{
+
+    padding-right: 1em;
+  }
+  }
+  @media (max-width: 768px){
+    .contact__header{
+font-size: var(--size-3xl);
+      padding-right: .05em;
+    }
+    .contact{
+      
+    font-size: var(--size-lg);
+      
+  }
+ 
+    
+  }
+ 
+  
+  
+  @media (max-width: 640px) {
+    .btn {
+     
+      margin-left: 2em;
+    
+  }
+  .contact__header{
+
+    padding-right: 0em;
+  }
+}
+
+@media (max-width: 420px) {
+  .contact__header{
+    font-size: var(--size-2xl);
+         
+        }
+        .contact{
+      
+          font-size: var(--size-base);
+            
+        }
+}
+
